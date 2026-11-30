@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.db
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Parquet & Cache
+*.parquet
+.cache/
+.pytest_cache/
+
+# Artifacts & temp
+*.log
+
+
+# Large fraud detection datasets
+backend/data/raw/
+
+# Dataset files
+*.csv
